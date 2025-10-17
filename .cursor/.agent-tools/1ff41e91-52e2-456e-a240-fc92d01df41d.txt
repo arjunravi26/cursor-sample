@@ -1,0 +1,140 @@
+                                                                                
+ Usage: python -m ifa.cli demo [OPTIONS]                                        
+                                                                                
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ in _run_module_as_main:198                                                   │
+│ ╭───────────────────────────────── locals ─────────────────────────────────╮ │
+│ │   alter_argv = True                                                      │ │
+│ │         code = <code object <module> at 0x2eb597b0, file                 │ │
+│ │                "/workspace/src/ifa/cli.py", line 1>                      │ │
+│ │ main_globals = {                                                         │ │
+│ │                │   '__name__': '__main__',                               │ │
+│ │                │   '__doc__': None,                                      │ │
+│ │                │   '__package__': 'ifa',                                 │ │
+│ │                │   '__loader__':                                         │ │
+│ │                <_frozen_importlib_external.SourceFileLoader object at    │ │
+│ │                0x7f97a3f37450>,                                          │ │
+│ │                │   '__spec__': ModuleSpec(name='ifa.cli',                │ │
+│ │                loader=<_frozen_importlib_external.SourceFileLoader       │ │
+│ │                object at 0x7f97a3f37450>,                                │ │
+│ │                origin='/workspace/src/ifa/cli.py'),                      │ │
+│ │                │   '__annotations__': {},                                │ │
+│ │                │   '__builtins__': <module 'builtins' (built-in)>,       │ │
+│ │                │   '__file__': '/workspace/src/ifa/cli.py',              │ │
+│ │                │   '__cached__':                                         │ │
+│ │                '/workspace/src/ifa/__pycache__/cli.cpython-313.pyc',     │ │
+│ │                │   'annotations': _Feature((3, 7, 0, 'beta', 1), None,   │ │
+│ │                16777216),                                                │ │
+│ │                │   ... +17                                               │ │
+│ │                }                                                         │ │
+│ │     mod_name = 'ifa.cli'                                                 │ │
+│ │     mod_spec = ModuleSpec(name='ifa.cli',                                │ │
+│ │                loader=<_frozen_importlib_external.SourceFileLoader       │ │
+│ │                object at 0x7f97a3f37450>,                                │ │
+│ │                origin='/workspace/src/ifa/cli.py')                       │ │
+│ ╰──────────────────────────────────────────────────────────────────────────╯ │
+│ in _run_code:88                                                              │
+│ ╭───────────────────────────────── locals ─────────────────────────────────╮ │
+│ │       cached = '/workspace/src/ifa/__pycache__/cli.cpython-313.pyc'      │ │
+│ │         code = <code object <module> at 0x2eb597b0, file                 │ │
+│ │                "/workspace/src/ifa/cli.py", line 1>                      │ │
+│ │        fname = '/workspace/src/ifa/cli.py'                               │ │
+│ │ init_globals = None                                                      │ │
+│ │       loader = <_frozen_importlib_external.SourceFileLoader object at    │ │
+│ │                0x7f97a3f37450>                                           │ │
+│ │     mod_name = '__main__'                                                │ │
+│ │     mod_spec = ModuleSpec(name='ifa.cli',                                │ │
+│ │                loader=<_frozen_importlib_external.SourceFileLoader       │ │
+│ │                object at 0x7f97a3f37450>,                                │ │
+│ │                origin='/workspace/src/ifa/cli.py')                       │ │
+│ │     pkg_name = 'ifa'                                                     │ │
+│ │  run_globals = {                                                         │ │
+│ │                │   '__name__': '__main__',                               │ │
+│ │                │   '__doc__': None,                                      │ │
+│ │                │   '__package__': 'ifa',                                 │ │
+│ │                │   '__loader__':                                         │ │
+│ │                <_frozen_importlib_external.SourceFileLoader object at    │ │
+│ │                0x7f97a3f37450>,                                          │ │
+│ │                │   '__spec__': ModuleSpec(name='ifa.cli',                │ │
+│ │                loader=<_frozen_importlib_external.SourceFileLoader       │ │
+│ │                object at 0x7f97a3f37450>,                                │ │
+│ │                origin='/workspace/src/ifa/cli.py'),                      │ │
+│ │                │   '__annotations__': {},                                │ │
+│ │                │   '__builtins__': <module 'builtins' (built-in)>,       │ │
+│ │                │   '__file__': '/workspace/src/ifa/cli.py',              │ │
+│ │                │   '__cached__':                                         │ │
+│ │                '/workspace/src/ifa/__pycache__/cli.cpython-313.pyc',     │ │
+│ │                │   'annotations': _Feature((3, 7, 0, 'beta', 1), None,   │ │
+│ │                16777216),                                                │ │
+│ │                │   ... +17                                               │ │
+│ │                }                                                         │ │
+│ │  script_name = None                                                      │ │
+│ ╰──────────────────────────────────────────────────────────────────────────╯ │
+│                                                                              │
+│ /workspace/src/ifa/cli.py:113 in <module>                                    │
+│                                                                              │
+│   110                                                                        │
+│   111                                                                        │
+│   112 if __name__ == "__main__":                                             │
+│ ❱ 113 │   app()                                                              │
+│   114                                                                        │
+│                                                                              │
+│ ╭───────────────────────────────── locals ─────────────────────────────────╮ │
+│ │ annotations = _Feature((3, 7, 0, 'beta', 1), None, 16777216)             │ │
+│ │         app = <typer.main.Typer object at 0x7f97a33fcec0>                │ │
+│ │        json = <module 'json' from                                        │ │
+│ │               '/usr/lib/python3.13/json/__init__.py'>                    │ │
+│ │        List = typing.List                                                │ │
+│ │    Optional = typing.Optional                                            │ │
+│ │       typer = <module 'typer' from                                       │ │
+│ │               '/home/ubuntu/.local/lib/python3.13/site-packages/typer/_… │ │
+│ ╰──────────────────────────────────────────────────────────────────────────╯ │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/typer/main.py:338 in        │
+│ __call__                                                                     │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/typer/main.py:321 in        │
+│ __call__                                                                     │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/click/core.py:1462 in       │
+│ __call__                                                                     │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/typer/core.py:728 in main   │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/typer/core.py:197 in _main  │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/click/core.py:1848 in       │
+│ invoke                                                                       │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/click/core.py:1206 in       │
+│ make_context                                                                 │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/click/core.py:1217 in       │
+│ parse_args                                                                   │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/click/core.py:2516 in       │
+│ handle_parse_result                                                          │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/click/core.py:2411 in       │
+│ process_value                                                                │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/click/decorators.py:539 in  │
+│ show_help                                                                    │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/click/core.py:750 in        │
+│ get_help                                                                     │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/click/core.py:1084 in       │
+│ get_help                                                                     │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/typer/core.py:679 in        │
+│ format_help                                                                  │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/typer/rich_utils.py:611 in  │
+│ rich_format_help                                                             │
+│                                                                              │
+│ /home/ubuntu/.local/lib/python3.13/site-packages/typer/rich_utils.py:370 in  │
+│ _print_options_panel                                                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+TypeError: Parameter.make_metavar() missing 1 required positional argument: 
+'ctx'

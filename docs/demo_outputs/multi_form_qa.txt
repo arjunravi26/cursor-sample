@@ -1,0 +1,4 @@
+Q: What is the total amount due?
+A: Total: $1,234.56
+confidence=0.45
+source=invoice_001.txt

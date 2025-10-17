@@ -1,0 +1,12 @@
+Key fields:
+- address: 456 Oak Avenue, Springfield
+- dob: 02/20/1985
+- email: john.public@example.org
+- name: John Q. Public
+- patient_id: MRN-12345
+- phone: +1 555 987 6543
+- policy_number: HMO-778899
+Salient lines:
+- Phone: +1 555 987 6543
+- Policy Number: HMO-778899
+- Address: 456 Oak Avenue, Springfield

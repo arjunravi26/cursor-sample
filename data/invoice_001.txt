@@ -1,0 +1,9 @@
+Invoice
+Invoice No: INV-1001
+Date: 2025-01-15
+Name: Jane Doe
+Email: jane.doe@example.com
+Phone: (555) 123-4567
+Address: 123 Market Street, Springfield, IL 62701
+Total: $1,234.56
+Notes: Thank you for your business.

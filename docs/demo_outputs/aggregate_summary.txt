@@ -1,0 +1,12 @@
+Documents analyzed: 2
+Most common extracted fields:
+- address: 2 forms
+- email: 2 forms
+- name: 2 forms
+- phone: 2 forms
+- dob: 1 forms
+- invoice_number: 1 forms
+- patient_id: 1 forms
+- policy_number: 1 forms
+- total_amount: 1 forms
+Total 'total_amount' across forms: 1234.56 (from 1 forms)
