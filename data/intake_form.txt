@@ -1,0 +1,10 @@
+Patient Intake Form
+Date: 2025-02-20
+Full Name: John Q. Public
+DOB: 02/20/1985
+Email: john.public@example.org
+Phone: +1 555 987 6543
+Address: 456 Oak Avenue, Springfield
+Policy Number: HMO-778899
+Patient ID: MRN-12345
+Chief Complaint: Persistent cough for 2 weeks.
